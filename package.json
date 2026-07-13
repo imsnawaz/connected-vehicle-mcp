@@ -1,0 +1,33 @@
+{
+  "name": "connected-vehicle-mcp",
+  "version": "0.2.0",
+  "private": true,
+  "description": "MCP server exposing connected-vehicle OBD-II telematics and health scoring to AI agents.",
+  "type": "module",
+  "bin": {
+    "connected-vehicle-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "inspect": "npx @modelcontextprotocol/inspector node dist/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "jsforce": "^3.10.17",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}
